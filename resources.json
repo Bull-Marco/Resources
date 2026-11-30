@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-30T10:25:12+01:00",
+  "exported_at": "2026-11-30T13:55:12+01:00",
   "today": "2026-11-30",
   "resources": [
     {
@@ -7963,12 +7963,27 @@
           "returned_at": "2026-10-23T07:27:50",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 599,
+          "resource_id": 93,
+          "start_date": "2026-11-30",
+          "end_date": "2026-12-02",
+          "slot": "TAG",
+          "booked_by": "Thomas Lauerer",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-02 · bei Thomas Lauerer"
       }
     },
     {
