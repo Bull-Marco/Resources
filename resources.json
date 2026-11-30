@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-11-30T07:55:12+01:00",
+  "exported_at": "2026-11-30T08:25:12+01:00",
   "today": "2026-11-30",
   "resources": [
     {
@@ -1196,6 +1196,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-11-30T08:01:09",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 596,
+          "resource_id": 16,
+          "start_date": "2026-11-30",
+          "end_date": "2026-12-02",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -1203,9 +1218,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Andreas Hornung"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-02 · bei Jonathan Zöllner"
       }
     },
     {
@@ -3894,7 +3909,7 @@
           "id": 581,
           "resource_id": 111,
           "start_date": "2026-11-23",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-04",
           "slot": "TAG",
           "booked_by": "Philipp Kappler",
           "user_id": null,
@@ -3907,9 +3922,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Philipp Kappler"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-04 · bei Philipp Kappler"
       }
     },
     {
@@ -4931,7 +4946,7 @@
           "id": 583,
           "resource_id": 95,
           "start_date": "2026-11-23",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-04",
           "slot": "TAG",
           "booked_by": "Christian Montag",
           "user_id": null,
@@ -4944,9 +4959,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Christian Montag"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-04 · bei Christian Montag"
       }
     },
     {
@@ -5086,7 +5101,7 @@
           "id": 582,
           "resource_id": 52,
           "start_date": "2026-11-23",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-04",
           "slot": "TAG",
           "booked_by": "Jonathan Zöllner",
           "user_id": null,
@@ -5099,9 +5114,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-04 · bei Jonathan Zöllner"
       }
     },
     {
@@ -6435,8 +6450,8 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-11-30T08:01:42",
           "deleted": 0,
           "deleted_at": null
         }
@@ -6444,7 +6459,7 @@
       "status": {
         "code": "overdue",
         "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Quentin Richert"
+        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
       }
     },
     {
@@ -7292,16 +7307,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-11-30T08:01:36",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Gero"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -7471,7 +7486,7 @@
           "id": 504,
           "resource_id": 112,
           "start_date": "2026-11-02",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Christian Montag",
           "user_id": null,
@@ -7484,9 +7499,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Christian Montag"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Christian Montag"
       }
     },
     {
@@ -10203,7 +10218,7 @@
           "id": 529,
           "resource_id": 72,
           "start_date": "2026-11-06",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Maurice Staub",
           "user_id": null,
@@ -10216,9 +10231,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Maurice Staub"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Maurice Staub"
       }
     },
     {
@@ -10238,7 +10253,7 @@
           "id": 461,
           "resource_id": 73,
           "start_date": "2026-10-20",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Philipp Kappler",
           "user_id": null,
@@ -10251,9 +10266,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Philipp Kappler"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
       }
     },
     {
@@ -10288,7 +10303,7 @@
           "id": 462,
           "resource_id": 74,
           "start_date": "2026-10-20",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Philipp Kappler",
           "user_id": null,
@@ -10301,9 +10316,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Philipp Kappler"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
       }
     },
     {
@@ -10323,7 +10338,7 @@
           "id": 541,
           "resource_id": 75,
           "start_date": "2026-11-09",
-          "end_date": "2026-11-27",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Maurice Staub",
           "user_id": null,
@@ -10336,9 +10351,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-27 · bei Maurice Staub"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Maurice Staub"
       }
     },
     {
