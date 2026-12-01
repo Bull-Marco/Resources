@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-01T16:25:15+01:00",
-  "today": "2026-12-01",
+  "exported_at": "2026-12-02T00:25:12+01:00",
+  "today": "2026-12-02",
   "resources": [
     {
       "id": 91,
@@ -1218,9 +1218,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-02 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -5579,9 +5579,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-01 · bei Jonathan Zöllner"
       }
     },
     {
@@ -5614,9 +5614,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-01 · bei Jonathan Zöllner"
       }
     },
     {
@@ -6074,9 +6074,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Emanuel Klotz"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-01 · bei Emanuel Klotz"
       }
     },
     {
