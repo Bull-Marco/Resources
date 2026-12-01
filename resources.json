@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-01T14:55:12+01:00",
+  "exported_at": "2026-12-01T16:25:15+01:00",
   "today": "2026-12-01",
   "resources": [
     {
@@ -4403,11 +4403,27 @@
       "deleted": 0,
       "group_name": "Pool-Werkzeug",
       "group_type": "Werkzeuggruppe",
-      "bookings": [],
+      "bookings": [
+        {
+          "id": 605,
+          "resource_id": 108,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-31",
+          "slot": "TAG",
+          "booked_by": "Dat Nguyen",
+          "user_id": null,
+          "project": "Kubota 24066",
+          "notes": "Andreas Schneiders hat:\n- Absaugung\n- Bit-Set (2057803), ohne PH2 und TX40",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        }
+      ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-31 · bei Dat Nguyen"
       }
     },
     {
