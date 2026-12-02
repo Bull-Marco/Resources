@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-02T15:25:11+01:00",
-  "today": "2026-12-02",
+  "exported_at": "2026-12-03T00:25:12+01:00",
+  "today": "2026-12-03",
   "resources": [
     {
       "id": 91,
@@ -1233,9 +1233,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-02 · bei Jonathan Zöllner"
       }
     },
     {
