@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-02T00:25:12+01:00",
+  "exported_at": "2026-12-02T15:25:11+01:00",
   "today": "2026-12-02",
   "resources": [
     {
@@ -1208,6 +1208,21 @@
           "end_date": "2026-12-02",
           "slot": "TAG",
           "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 607,
+          "resource_id": 16,
+          "start_date": "2026-12-04",
+          "end_date": "2026-12-04",
+          "slot": "TAG",
+          "booked_by": "Maurice Staub",
           "user_id": null,
           "project": "",
           "notes": "",
@@ -6067,16 +6082,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-02T15:12:27",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-01 · bei Emanuel Klotz"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -8861,12 +8876,27 @@
           "returned_at": "2026-11-18T10:57:36",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 608,
+          "resource_id": 77,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-11",
+          "slot": "TAG",
+          "booked_by": "Mirko Nikolaus",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Mirko Nikolaus"
       }
     },
     {
@@ -9319,6 +9349,21 @@
           "notes": "",
           "returned": 1,
           "returned_at": "2026-12-01T07:53:33",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 606,
+          "resource_id": 90,
+          "start_date": "2026-12-04",
+          "end_date": "2026-12-06",
+          "slot": "TAG",
+          "booked_by": "Jörg Schneider",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
           "deleted": 0,
           "deleted_at": null
         }
