@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-03T00:25:12+01:00",
+  "exported_at": "2026-12-03T09:55:13+01:00",
   "today": "2026-12-03",
   "resources": [
     {
@@ -8760,6 +8760,21 @@
           "notes": "",
           "returned": 1,
           "returned_at": "2026-11-17T07:53:19",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 609,
+          "resource_id": 136,
+          "start_date": "2026-12-04",
+          "end_date": "2026-12-04",
+          "slot": "TAG",
+          "booked_by": "Maurice Staub",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
           "deleted": 0,
           "deleted_at": null
         }
