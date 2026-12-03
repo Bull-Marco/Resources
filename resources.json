@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-03T09:55:13+01:00",
-  "today": "2026-12-03",
+  "exported_at": "2026-12-04T00:25:11+01:00",
+  "today": "2026-12-04",
   "resources": [
     {
       "id": 91,
@@ -168,9 +168,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Ender i.A. Laurer"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Ender i.A. Laurer"
       }
     },
     {
@@ -1233,9 +1233,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-02 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -3937,9 +3937,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Philipp Kappler"
       }
     },
     {
@@ -4026,9 +4026,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Emil Vollmar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Emil Vollmar"
       }
     },
     {
@@ -5025,9 +5025,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Christian Montag"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Christian Montag"
       }
     },
     {
@@ -5180,9 +5180,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -7255,9 +7255,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -8780,9 +8780,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -9384,9 +9384,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-30 · bei Silvia Braun"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-06 · bei Jörg Schneider"
       }
     },
     {
@@ -10212,9 +10212,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Spang Danny"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Spang Danny"
       }
     },
     {
@@ -10368,9 +10368,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-04 · bei Spang Danny"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Spang Danny"
       }
     },
     {
