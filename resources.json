@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-04T08:25:14+01:00",
+  "exported_at": "2026-12-04T08:55:12+01:00",
   "today": "2026-12-04",
   "resources": [
     {
@@ -9694,12 +9694,27 @@
           "returned_at": "2026-11-26T07:09:49",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 613,
+          "resource_id": 18,
+          "start_date": "2026-12-04",
+          "end_date": "2026-12-04",
+          "slot": "TAG",
+          "booked_by": "Maurice Staub",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
