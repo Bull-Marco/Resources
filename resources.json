@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-04T08:55:12+01:00",
+  "exported_at": "2026-12-04T10:25:12+01:00",
   "today": "2026-12-04",
   "resources": [
     {
@@ -5537,6 +5537,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-04T09:55:44",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 614,
+          "resource_id": 24,
+          "start_date": "2026-12-04",
+          "end_date": "2026-12-04",
+          "slot": "TAG",
+          "booked_by": "Quentin Richert",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -5544,9 +5559,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-07 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Quentin Richert"
       }
     },
     {
@@ -5602,6 +5617,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-04T09:55:46",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 615,
+          "resource_id": 13,
+          "start_date": "2026-12-04",
+          "end_date": "2026-12-04",
+          "slot": "TAG",
+          "booked_by": "Quentin Richert",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -5609,9 +5639,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-07 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Quentin Richert"
       }
     },
     {
