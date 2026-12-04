@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-04T00:25:11+01:00",
+  "exported_at": "2026-12-04T08:25:14+01:00",
   "today": "2026-12-04",
   "resources": [
     {
@@ -1211,18 +1211,18 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-04T07:59:50",
           "deleted": 0,
           "deleted_at": null
         },
         {
-          "id": 607,
+          "id": 610,
           "resource_id": 16,
           "start_date": "2026-12-04",
-          "end_date": "2026-12-04",
+          "end_date": "2026-12-07",
           "slot": "TAG",
-          "booked_by": "Maurice Staub",
+          "booked_by": "Gero Lind",
           "user_id": null,
           "project": "",
           "notes": "",
@@ -1233,9 +1233,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-07 · bei Gero Lind"
       }
     },
     {
@@ -5526,12 +5526,27 @@
           "returned_at": "2026-11-10T16:01:52",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 612,
+          "resource_id": 24,
+          "start_date": "2026-12-01",
+          "end_date": "2026-12-07",
+          "slot": "TAG",
+          "booked_by": "Philipp Kappler",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-07 · bei Philipp Kappler"
       }
     },
     {
@@ -5578,12 +5593,12 @@
           "deleted_at": null
         },
         {
-          "id": 601,
+          "id": 611,
           "resource_id": 13,
           "start_date": "2026-12-01",
-          "end_date": "2026-12-01",
+          "end_date": "2026-12-07",
           "slot": "TAG",
-          "booked_by": "Jonathan Zöllner",
+          "booked_by": "Philipp Kappler",
           "user_id": null,
           "project": "",
           "notes": "",
@@ -5594,9 +5609,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-01 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-07 · bei Philipp Kappler"
       }
     },
     {
@@ -5611,27 +5626,11 @@
       "deleted": 0,
       "group_name": "Messgeräte",
       "group_type": "Werkzeuggruppe",
-      "bookings": [
-        {
-          "id": 600,
-          "resource_id": 142,
-          "start_date": "2026-12-01",
-          "end_date": "2026-12-01",
-          "slot": "TAG",
-          "booked_by": "Jonathan Zöllner",
-          "user_id": null,
-          "project": "",
-          "notes": "",
-          "returned": 0,
-          "returned_at": null,
-          "deleted": 0,
-          "deleted_at": null
-        }
-      ],
+      "bookings": [],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-01 · bei Jonathan Zöllner"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
