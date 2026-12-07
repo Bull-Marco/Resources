@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-07T00:25:11+01:00",
+  "exported_at": "2026-12-07T13:25:12+01:00",
   "today": "2026-12-07",
   "resources": [
     {
@@ -1226,6 +1226,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-07T13:19:24",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 616,
+          "resource_id": 16,
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-09",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -1233,9 +1248,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Gero Lind"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-09 · bei Jonathan Zöllner"
       }
     },
     {
@@ -3406,11 +3421,27 @@
       "deleted": 0,
       "group_name": "Pool-Werkzeug",
       "group_type": "Werkzeuggruppe",
-      "bookings": [],
+      "bookings": [
+        {
+          "id": 617,
+          "resource_id": 156,
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-09",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        }
+      ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-09 · bei Jonathan Zöllner"
       }
     },
     {
