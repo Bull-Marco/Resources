@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-07T16:25:12+01:00",
-  "today": "2026-12-07",
+  "exported_at": "2026-12-08T00:25:11+01:00",
+  "today": "2026-12-08",
   "resources": [
     {
       "id": 91,
@@ -6164,9 +6164,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Thomas Weber"
       }
     },
     {
@@ -9837,9 +9837,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-08 · bei Danny Spang"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Danny Spang"
       }
     },
     {
