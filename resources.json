@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-08T13:25:12+01:00",
-  "today": "2026-12-08",
+  "exported_at": "2026-12-09T00:25:12+01:00",
+  "today": "2026-12-09",
   "resources": [
     {
       "id": 91,
@@ -1248,9 +1248,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-09 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -3439,9 +3439,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-09 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -4447,9 +4447,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Edwin Teves"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-08 · bei Edwin Teves"
       }
     },
     {
@@ -6179,9 +6179,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Thomas Weber"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-08 · bei Thomas Weber"
       }
     },
     {
@@ -6674,9 +6674,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Edwin Teves"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-08 · bei Edwin Teves"
       }
     },
     {
@@ -9869,7 +9869,7 @@
       "status": {
         "code": "due",
         "label": "Heute",
-        "detail": "Heute zurück · bei Danny Spang"
+        "detail": "Heute zurück · bei Quentin Richert"
       }
     },
     {
@@ -10552,9 +10552,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-08 · bei Jonathan Zöllner"
       }
     },
     {
@@ -10767,9 +10767,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-08 · bei Jonathan Zöllner"
       }
     },
     {
