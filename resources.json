@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-08T08:25:11+01:00",
+  "exported_at": "2026-12-08T09:25:11+01:00",
   "today": "2026-12-08",
   "resources": [
     {
@@ -10350,12 +10350,12 @@
           "deleted_at": null
         },
         {
-          "id": 593,
+          "id": 623,
           "resource_id": 34,
-          "start_date": "2026-11-27",
-          "end_date": "2026-12-04",
+          "start_date": "2026-11-30",
+          "end_date": "2026-12-11",
           "slot": "TAG",
-          "booked_by": "Spang Danny",
+          "booked_by": "Maurice Staub",
           "user_id": null,
           "project": "",
           "notes": "",
@@ -10366,9 +10366,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Spang Danny"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Maurice Staub"
       }
     },
     {
@@ -10515,6 +10515,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-08T08:55:43",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 622,
+          "resource_id": 71,
+          "start_date": "2026-12-08",
+          "end_date": "2026-12-08",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -10522,9 +10537,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Spang Danny"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -10715,6 +10730,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-08T08:56:30",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 624,
+          "resource_id": 75,
+          "start_date": "2026-12-08",
+          "end_date": "2026-12-08",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -10722,9 +10752,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
