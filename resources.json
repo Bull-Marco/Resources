@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-08T00:25:11+01:00",
+  "exported_at": "2026-12-08T08:25:11+01:00",
   "today": "2026-12-08",
   "resources": [
     {
@@ -3955,7 +3955,7 @@
           "id": 581,
           "resource_id": 111,
           "start_date": "2026-11-23",
-          "end_date": "2026-12-04",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Philipp Kappler",
           "user_id": null,
@@ -3968,9 +3968,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Philipp Kappler"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
       }
     },
     {
@@ -5043,7 +5043,7 @@
           "id": 583,
           "resource_id": 95,
           "start_date": "2026-11-23",
-          "end_date": "2026-12-04",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Christian Montag",
           "user_id": null,
@@ -5056,9 +5056,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Christian Montag"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Christian Montag"
       }
     },
     {
@@ -5198,7 +5198,7 @@
           "id": 582,
           "resource_id": 52,
           "start_date": "2026-11-23",
-          "end_date": "2026-12-04",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Jonathan Zöllner",
           "user_id": null,
@@ -5211,9 +5211,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Jonathan Zöllner"
       }
     },
     {
@@ -6641,12 +6641,27 @@
           "returned_at": "2026-11-30T08:01:42",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 621,
+          "resource_id": 36,
+          "start_date": "2026-12-07",
+          "end_date": "2026-12-08",
+          "slot": "TAG",
+          "booked_by": "Edwin Teves",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Edwin Teves"
       }
     },
     {
@@ -7316,7 +7331,7 @@
           "id": 576,
           "resource_id": 29,
           "start_date": "2026-11-20",
-          "end_date": "2026-12-04",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Jonathan Zöllner",
           "user_id": 6,
@@ -7330,9 +7345,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Jonathan Zöllner"
       }
     },
     {
@@ -10005,16 +10020,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-08T08:17:08",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
