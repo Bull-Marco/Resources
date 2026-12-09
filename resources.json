@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-09T15:25:11+01:00",
+  "exported_at": "2026-12-09T16:25:11+01:00",
   "today": "2026-12-09",
   "resources": [
     {
@@ -155,22 +155,22 @@
           "id": 591,
           "resource_id": 91,
           "start_date": "2026-11-27",
-          "end_date": "2026-12-04",
+          "end_date": "2026-12-09",
           "slot": "TAG",
           "booked_by": "Ender i.A. Laurer",
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T16:23:17",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-04 · bei Ender i.A. Laurer"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -5632,12 +5632,27 @@
           "returned_at": "2026-12-07T16:07:32",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 630,
+          "resource_id": 24,
+          "start_date": "2026-12-09",
+          "end_date": "2026-12-11",
+          "slot": "TAG",
+          "booked_by": "Thomas Lauerer",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Thomas Lauerer"
       }
     },
     {
@@ -9533,6 +9548,36 @@
           "notes": "",
           "returned": 1,
           "returned_at": "2026-12-07T16:07:35",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 631,
+          "resource_id": 90,
+          "start_date": "2026-12-09",
+          "end_date": "2026-12-09",
+          "slot": "TAG",
+          "booked_by": "Staub Maurice",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-09T16:16:58",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 632,
+          "resource_id": 90,
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-15",
+          "slot": "TAG",
+          "booked_by": "Maurice Staub",
+          "user_id": null,
+          "project": "Renus",
+          "notes": "Kabeltrommel, die sich seit 09.12. im Crafter befindet bitte darin liegen lassen !\n",
+          "returned": 0,
+          "returned_at": null,
           "deleted": 0,
           "deleted_at": null
         }
