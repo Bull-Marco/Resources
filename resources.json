@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-09T00:25:12+01:00",
+  "exported_at": "2026-12-09T07:25:12+01:00",
   "today": "2026-12-09",
   "resources": [
     {
@@ -1241,6 +1241,36 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-09T07:23:54",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 626,
+          "resource_id": 16,
+          "start_date": "2026-12-09",
+          "end_date": "2026-12-09",
+          "slot": "TAG",
+          "booked_by": "Thomas Lauerer",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 627,
+          "resource_id": 16,
+          "start_date": "2026-12-10",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Mirko Nikolaus",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -1250,7 +1280,7 @@
       "status": {
         "code": "due",
         "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "detail": "Heute zurück · bei Thomas Lauerer"
       }
     },
     {
@@ -4440,16 +4470,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T07:24:36",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-08 · bei Edwin Teves"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -6172,16 +6202,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T07:24:41",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-08 · bei Thomas Weber"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -6667,8 +6697,8 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T07:24:34",
           "deleted": 0,
           "deleted_at": null
         }
@@ -6676,7 +6706,7 @@
       "status": {
         "code": "overdue",
         "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-08 · bei Edwin Teves"
+        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
       }
     },
     {
@@ -9845,8 +9875,8 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T07:24:35",
           "deleted": 0,
           "deleted_at": null
         },
@@ -9854,7 +9884,7 @@
           "id": 619,
           "resource_id": 18,
           "start_date": "2026-12-09",
-          "end_date": "2026-12-09",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Quentin Richert",
           "user_id": null,
@@ -9867,9 +9897,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Quentin Richert"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Quentin Richert"
       }
     },
     {
@@ -10545,16 +10575,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T07:24:42",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-08 · bei Jonathan Zöllner"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -10760,16 +10790,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-09T07:24:43",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-08 · bei Jonathan Zöllner"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
