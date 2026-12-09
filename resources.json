@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-09T08:55:12+01:00",
+  "exported_at": "2026-12-09T15:25:11+01:00",
   "today": "2026-12-09",
   "resources": [
     {
@@ -10579,6 +10579,21 @@
           "returned_at": "2026-12-09T07:24:42",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 628,
+          "resource_id": 71,
+          "start_date": "2026-12-11",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Sebastian Brede",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
@@ -10792,6 +10807,21 @@
           "notes": "",
           "returned": 1,
           "returned_at": "2026-12-09T07:24:43",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 629,
+          "resource_id": 75,
+          "start_date": "2026-12-11",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Sebastian Brede",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
           "deleted": 0,
           "deleted_at": null
         }
