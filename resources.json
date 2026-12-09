@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-09T07:25:12+01:00",
+  "exported_at": "2026-12-09T08:55:12+01:00",
   "today": "2026-12-09",
   "resources": [
     {
@@ -9884,7 +9884,7 @@
           "id": 619,
           "resource_id": 18,
           "start_date": "2026-12-09",
-          "end_date": "2026-12-11",
+          "end_date": "2026-12-16",
           "slot": "TAG",
           "booked_by": "Quentin Richert",
           "user_id": null,
@@ -9899,7 +9899,7 @@
       "status": {
         "code": "out",
         "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Quentin Richert"
+        "detail": "Unterwegs bis 2026-12-16 · bei Quentin Richert"
       }
     },
     {
