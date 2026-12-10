@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-10T14:55:12+01:00",
+  "exported_at": "2026-12-10T16:25:12+01:00",
   "today": "2026-12-10",
   "resources": [
     {
@@ -1260,27 +1260,12 @@
           "returned_at": null,
           "deleted": 0,
           "deleted_at": null
-        },
-        {
-          "id": 627,
-          "resource_id": 16,
-          "start_date": "2026-12-10",
-          "end_date": "2026-12-18",
-          "slot": "TAG",
-          "booked_by": "Mirko Nikolaus",
-          "user_id": null,
-          "project": "",
-          "notes": "",
-          "returned": 0,
-          "returned_at": null,
-          "deleted": 0,
-          "deleted_at": null
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Mirko Nikolaus"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-09 · bei Thomas Lauerer"
       }
     },
     {
@@ -3456,7 +3441,7 @@
           "id": 617,
           "resource_id": 156,
           "start_date": "2026-12-07",
-          "end_date": "2026-12-09",
+          "end_date": "2026-12-11",
           "slot": "TAG",
           "booked_by": "Jonathan Zöllner",
           "user_id": null,
@@ -3469,9 +3454,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-09 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-11 · bei Jonathan Zöllner"
       }
     },
     {
@@ -5643,6 +5628,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-10T16:06:07",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 635,
+          "resource_id": 24,
+          "start_date": "2026-12-11",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Mirko Nikolaus",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -5650,9 +5650,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Thomas Lauerer"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
