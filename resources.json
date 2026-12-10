@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-10T00:25:12+01:00",
+  "exported_at": "2026-12-10T10:55:12+01:00",
   "today": "2026-12-10",
   "resources": [
     {
@@ -8794,16 +8794,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-10T10:29:42",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Reparatur"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -9567,6 +9567,21 @@
           "deleted_at": null
         },
         {
+          "id": 633,
+          "resource_id": 90,
+          "start_date": "2026-12-10",
+          "end_date": "2026-12-10",
+          "slot": "TAG",
+          "booked_by": "Tevs Edwin",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
           "id": 632,
           "resource_id": 90,
           "start_date": "2026-12-15",
@@ -9583,9 +9598,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-30 · bei Silvia Braun"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Tevs Edwin"
       }
     },
     {
