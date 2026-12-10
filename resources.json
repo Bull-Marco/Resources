@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-10T16:25:12+01:00",
-  "today": "2026-12-10",
+  "exported_at": "2026-12-11T00:25:11+01:00",
+  "today": "2026-12-11",
   "resources": [
     {
       "id": 91,
@@ -2320,9 +2320,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Philipp Kappler"
       }
     },
     {
@@ -3454,9 +3454,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -3983,9 +3983,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Philipp Kappler"
       }
     },
     {
@@ -4072,9 +4072,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Emil Vollmar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Emil Vollmar"
       }
     },
     {
@@ -5086,9 +5086,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Christian Montag"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Christian Montag"
       }
     },
     {
@@ -5241,9 +5241,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -5650,9 +5650,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Mirko Nikolaus"
       }
     },
     {
@@ -6734,9 +6734,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Müller Alexandre (WErkstatt)"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-10 · bei Müller Alexandre (WErkstatt)"
       }
     },
     {
@@ -7420,9 +7420,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -7776,9 +7776,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Christian Montag"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Christian Montag"
       }
     },
     {
@@ -9074,9 +9074,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Mirko Nikolaus"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Mirko Nikolaus"
       }
     },
     {
@@ -10486,9 +10486,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -10672,9 +10672,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Sebastian Brede"
       }
     },
     {
@@ -10752,9 +10752,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -10787,9 +10787,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Philipp Kappler"
       }
     },
     {
@@ -10837,9 +10837,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-11 · bei Philipp Kappler"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Philipp Kappler"
       }
     },
     {
@@ -10902,9 +10902,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Sebastian Brede"
       }
     },
     {
