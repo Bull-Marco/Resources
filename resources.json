@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-10T13:55:12+01:00",
+  "exported_at": "2026-12-10T14:55:12+01:00",
   "today": "2026-12-10",
   "resources": [
     {
@@ -6716,12 +6716,27 @@
           "returned_at": "2026-12-09T07:24:34",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 634,
+          "resource_id": 36,
+          "start_date": "2026-12-10",
+          "end_date": "2026-12-10",
+          "slot": "TAG",
+          "booked_by": "Müller Alexandre (WErkstatt)",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Müller Alexandre (WErkstatt)"
       }
     },
     {
