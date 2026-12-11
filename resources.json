@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-11T15:55:12+01:00",
-  "today": "2026-12-11",
+  "exported_at": "2026-12-12T00:25:12+01:00",
+  "today": "2026-12-12",
   "resources": [
     {
       "id": 91,
@@ -3454,9 +3454,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Jonathan Zöllner"
       }
     },
     {
@@ -4072,9 +4072,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Emil Vollmar"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Emil Vollmar"
       }
     },
     {
@@ -4607,9 +4607,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Da"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Da"
       }
     },
     {
@@ -5271,9 +5271,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Jonathan Zöllner"
       }
     },
     {
@@ -7481,9 +7481,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Jonathan Zöllner"
       }
     },
     {
@@ -7837,9 +7837,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Christian Montag"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Christian Montag"
       }
     },
     {
@@ -9135,9 +9135,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Mirko Nikolaus"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Mirko Nikolaus"
       }
     },
     {
@@ -10547,9 +10547,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Maurice Staub"
       }
     },
     {
@@ -10813,9 +10813,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-11 · bei Maurice Staub"
       }
     },
     {
