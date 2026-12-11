@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-11T00:25:11+01:00",
+  "exported_at": "2026-12-11T07:55:12+01:00",
   "today": "2026-12-11",
   "resources": [
     {
@@ -4589,12 +4589,27 @@
           "returned_at": "2026-11-23T15:02:16",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 636,
+          "resource_id": 138,
+          "start_date": "2026-12-11",
+          "end_date": "2026-12-11",
+          "slot": "TAG",
+          "booked_by": "Da",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-10-30 · bei Jonathan Zöllner"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Da"
       }
     },
     {
@@ -7634,16 +7649,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-11T07:50:40",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-26 · bei Jörg"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
