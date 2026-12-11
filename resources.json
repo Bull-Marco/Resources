@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-11T07:55:12+01:00",
+  "exported_at": "2026-12-11T09:55:12+01:00",
   "today": "2026-12-11",
   "resources": [
     {
@@ -5094,6 +5094,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-11T09:32:43",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 637,
+          "resource_id": 95,
+          "start_date": "2026-12-11",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Danny Spang",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -5101,9 +5116,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Christian Montag"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Danny Spang"
       }
     },
     {
@@ -6742,8 +6757,8 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-11T09:30:23",
           "deleted": 0,
           "deleted_at": null
         }
@@ -6751,7 +6766,7 @@
       "status": {
         "code": "overdue",
         "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-10 · bei Müller Alexandre (WErkstatt)"
+        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
       }
     },
     {
