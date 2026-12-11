@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-11T12:25:12+01:00",
+  "exported_at": "2026-12-11T12:55:12+01:00",
   "today": "2026-12-11",
   "resources": [
     {
@@ -10862,6 +10862,21 @@
           "notes": "",
           "returned": 1,
           "returned_at": "2026-12-11T12:24:56",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 638,
+          "resource_id": 74,
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Danny Spang",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
           "deleted": 0,
           "deleted_at": null
         }
