@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-13T00:25:12+01:00",
-  "today": "2026-12-13",
+  "exported_at": "2026-12-14T00:25:11+01:00",
+  "today": "2026-12-14",
   "resources": [
     {
       "id": 91,
@@ -10913,9 +10913,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Danny Spang"
       }
     },
     {
