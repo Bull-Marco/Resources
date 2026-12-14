@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-14T12:55:12+01:00",
+  "exported_at": "2026-12-14T13:55:12+01:00",
   "today": "2026-12-14",
   "resources": [
     {
@@ -9712,6 +9712,21 @@
           "user_id": null,
           "project": "Renus",
           "notes": "Kabeltrommel, die sich seit 09.12. im Crafter befindet bitte darin liegen lassen !\n",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 644,
+          "resource_id": 90,
+          "start_date": "2026-12-16",
+          "end_date": "2026-12-16",
+          "slot": "TAG",
+          "booked_by": "Mirko Nikolaus",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
