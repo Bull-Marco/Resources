@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-14T00:25:11+01:00",
+  "exported_at": "2026-12-14T08:55:12+01:00",
   "today": "2026-12-14",
   "resources": [
     {
@@ -1597,12 +1597,27 @@
           "returned_at": "2026-10-14T15:43:23",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 642,
+          "resource_id": 56,
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-14",
+          "slot": "TAG",
+          "booked_by": "Gero Lind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Gero Lind"
       }
     },
     {
@@ -4459,12 +4474,27 @@
           "returned_at": "2026-12-09T07:24:36",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 643,
+          "resource_id": 65,
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-14",
+          "slot": "TAG",
+          "booked_by": "Gero Lind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Gero Lind"
       }
     },
     {
@@ -6792,12 +6822,27 @@
           "returned_at": "2026-12-11T09:30:23",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 641,
+          "resource_id": 36,
+          "start_date": "2026-12-14",
+          "end_date": "2026-12-14",
+          "slot": "TAG",
+          "booked_by": "GeroLind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei GeroLind"
       }
     },
     {
@@ -9122,7 +9167,7 @@
           "id": 608,
           "resource_id": 77,
           "start_date": "2026-12-01",
-          "end_date": "2026-12-11",
+          "end_date": "2026-12-18",
           "slot": "TAG",
           "booked_by": "Mirko Nikolaus",
           "user_id": null,
@@ -9135,9 +9180,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-11 · bei Mirko Nikolaus"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Mirko Nikolaus"
       }
     },
     {
