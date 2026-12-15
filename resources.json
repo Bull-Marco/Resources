@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-15T14:25:12+01:00",
+  "exported_at": "2026-12-15T16:25:12+01:00",
   "today": "2026-12-15",
   "resources": [
     {
@@ -1271,16 +1271,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-15T15:57:59",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Thomas Lauerer"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -2970,7 +2970,23 @@
       "deleted": 0,
       "group_name": "Sicherheitszubehör",
       "group_type": "Werkzeuggruppe",
-      "bookings": [],
+      "bookings": [
+        {
+          "id": 653,
+          "resource_id": 106,
+          "start_date": "2026-12-18",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Thomas Lauerer",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        }
+      ],
       "status": {
         "code": "available",
         "label": "Verfügbar",
@@ -10370,12 +10386,27 @@
           "returned_at": "2026-12-08T08:17:08",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 652,
+          "resource_id": 55,
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Thomas Lauerer",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Thomas Lauerer"
       }
     },
     {
