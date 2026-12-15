@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-15T09:55:11+01:00",
+  "exported_at": "2026-12-15T13:55:11+01:00",
   "today": "2026-12-15",
   "resources": [
     {
@@ -6329,6 +6329,21 @@
           "deleted_at": null
         },
         {
+          "id": 650,
+          "resource_id": 92,
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-16",
+          "slot": "TAG",
+          "booked_by": "Pascal Rivera",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
           "id": 640,
           "resource_id": 92,
           "start_date": "2026-12-21",
@@ -6345,9 +6360,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-16 · bei Pascal Rivera"
       }
     },
     {
@@ -9772,8 +9787,8 @@
           "user_id": null,
           "project": "Renus",
           "notes": "Kabeltrommel, die sich seit 09.12. im Crafter befindet bitte darin liegen lassen !\n",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-15T13:28:13",
           "deleted": 0,
           "deleted_at": null
         },
@@ -9791,12 +9806,27 @@
           "returned_at": null,
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 649,
+          "resource_id": 90,
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Staub Maurice",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-11-30 · bei Silvia Braun"
       }
     },
     {
