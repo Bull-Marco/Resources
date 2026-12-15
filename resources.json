@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-15T00:25:12+01:00",
+  "exported_at": "2026-12-15T09:55:11+01:00",
   "today": "2026-12-15",
   "resources": [
     {
@@ -4504,12 +4504,27 @@
           "returned_at": "2026-12-14T12:36:01",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 646,
+          "resource_id": 65,
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-16",
+          "slot": "TAG",
+          "booked_by": "Gero Lind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-16 · bei Gero Lind"
       }
     },
     {
@@ -6852,12 +6867,27 @@
           "returned_at": "2026-12-14T12:35:36",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 647,
+          "resource_id": 36,
+          "start_date": "2026-12-15",
+          "end_date": "2026-12-16",
+          "slot": "TAG",
+          "booked_by": "Gero Lind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-09-30 · bei Jörg Schneider"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-16 · bei Gero Lind"
       }
     },
     {
@@ -7759,12 +7789,27 @@
           "returned_at": "2026-12-11T07:50:40",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 648,
+          "resource_id": 121,
+          "start_date": "2026-12-15",
+          "end_date": "2027-01-08",
+          "slot": "TAG",
+          "booked_by": "Gero Lind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-08 · bei Gero Lind"
       }
     },
     {
@@ -10609,7 +10654,7 @@
           "id": 623,
           "resource_id": 34,
           "start_date": "2026-11-30",
-          "end_date": "2026-12-11",
+          "end_date": "2026-12-25",
           "slot": "TAG",
           "booked_by": "Maurice Staub",
           "user_id": null,
@@ -10622,9 +10667,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-11 · bei Maurice Staub"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-25 · bei Maurice Staub"
       }
     },
     {
@@ -10875,7 +10920,7 @@
           "id": 529,
           "resource_id": 72,
           "start_date": "2026-11-06",
-          "end_date": "2026-12-11",
+          "end_date": "2026-12-25",
           "slot": "TAG",
           "booked_by": "Maurice Staub",
           "user_id": null,
@@ -10888,9 +10933,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-11 · bei Maurice Staub"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-25 · bei Maurice Staub"
       }
     },
     {
