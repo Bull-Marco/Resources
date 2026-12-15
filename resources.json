@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-15T13:55:11+01:00",
+  "exported_at": "2026-12-15T14:25:12+01:00",
   "today": "2026-12-15",
   "resources": [
     {
@@ -4095,6 +4095,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-15T14:20:05",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 651,
+          "resource_id": 158,
+          "start_date": "2026-12-09",
+          "end_date": "2026-12-31",
+          "slot": "TAG",
+          "booked_by": "Andreas Schneiders",
+          "user_id": null,
+          "project": "Framas",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -4102,9 +4117,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-11 · bei Emil Vollmar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-31 · bei Andreas Schneiders"
       }
     },
     {
