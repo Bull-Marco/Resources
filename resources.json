@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-16T14:25:12+01:00",
+  "exported_at": "2026-12-16T16:55:11+01:00",
   "today": "2026-12-16",
   "resources": [
     {
@@ -7299,11 +7299,27 @@
       "deleted": 0,
       "group_name": "Pool-Werkzeug",
       "group_type": "Werkzeuggruppe",
-      "bookings": [],
+      "bookings": [
+        {
+          "id": 655,
+          "resource_id": 155,
+          "start_date": "2026-12-16",
+          "end_date": "2026-12-17",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        }
+      ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-17 · bei Jonathan Zöllner"
       }
     },
     {
