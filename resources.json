@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-16T00:25:12+01:00",
+  "exported_at": "2026-12-16T14:25:12+01:00",
   "today": "2026-12-16",
   "resources": [
     {
@@ -1480,6 +1480,21 @@
           "notes": "",
           "returned": 1,
           "returned_at": "2026-11-17T07:57:22",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 654,
+          "resource_id": 58,
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-17",
+          "slot": "TAG",
+          "booked_by": "Gero Lind",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
           "deleted": 0,
           "deleted_at": null
         }
@@ -7981,16 +7996,16 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-16T14:01:51",
           "deleted": 0,
           "deleted_at": null
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-11 · bei Christian Montag"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
