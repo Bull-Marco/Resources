@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-17T00:25:11+01:00",
+  "exported_at": "2026-12-17T12:55:12+01:00",
   "today": "2026-12-17",
   "resources": [
     {
@@ -4561,6 +4561,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-17T12:40:44",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 656,
+          "resource_id": 65,
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-17",
+          "slot": "TAG",
+          "booked_by": "Jonathan Zöllner",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -4568,9 +4583,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-16 · bei Gero Lind"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jonathan Zöllner"
       }
     },
     {
@@ -6384,8 +6399,8 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-17T12:41:06",
           "deleted": 0,
           "deleted_at": null
         },
@@ -6406,9 +6421,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-16 · bei Pascal Rivera"
+        "code": "available",
+        "label": "Verfügbar",
+        "detail": "Verfügbar"
       }
     },
     {
@@ -9864,18 +9879,18 @@
           "user_id": null,
           "project": "",
           "notes": "",
-          "returned": 0,
-          "returned_at": null,
+          "returned": 1,
+          "returned_at": "2026-12-17T12:41:10",
           "deleted": 0,
           "deleted_at": null
         },
         {
-          "id": 649,
+          "id": 657,
           "resource_id": 90,
           "start_date": "2026-12-17",
-          "end_date": "2026-12-18",
+          "end_date": "2026-12-17",
           "slot": "TAG",
-          "booked_by": "Staub Maurice",
+          "booked_by": "Jörg Schneider",
           "user_id": null,
           "project": "",
           "notes": "",
@@ -9886,9 +9901,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Staub Maurice"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Jörg Schneider"
       }
     },
     {
