@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-17T16:25:12+01:00",
-  "today": "2026-12-17",
+  "exported_at": "2026-12-18T00:25:12+01:00",
+  "today": "2026-12-18",
   "resources": [
     {
       "id": 91,
@@ -1500,9 +1500,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Gero Lind"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-17 · bei Gero Lind"
       }
     },
     {
@@ -3003,9 +3003,9 @@
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Thomas Lauerer"
       }
     },
     {
@@ -3750,9 +3750,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -3785,9 +3785,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -4583,9 +4583,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-17 · bei Jonathan Zöllner"
       }
     },
     {
@@ -5237,9 +5237,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Danny Spang"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Danny Spang"
       }
     },
     {
@@ -5552,9 +5552,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Emanuel Klotz"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Emanuel Klotz"
       }
     },
     {
@@ -5817,9 +5817,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Mirko Nikolaus"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Mirko Nikolaus"
       }
     },
     {
@@ -7332,9 +7332,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jonathan Zöllner"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-17 · bei Jonathan Zöllner"
       }
     },
     {
@@ -9332,9 +9332,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Mirko Nikolaus"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Mirko Nikolaus"
       }
     },
     {
@@ -9931,9 +9931,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -10480,9 +10480,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Thomas Lauerer"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Thomas Lauerer"
       }
     },
     {
@@ -11005,9 +11005,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Sebastian Brede"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Sebastian Brede"
       }
     },
     {
@@ -11185,9 +11185,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Danny Spang"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Danny Spang"
       }
     },
     {
@@ -11250,9 +11250,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-18 · bei Sebastian Brede"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Sebastian Brede"
       }
     },
     {
