@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-17T12:55:12+01:00",
+  "exported_at": "2026-12-17T16:25:12+01:00",
   "today": "2026-12-17",
   "resources": [
     {
@@ -9894,6 +9894,36 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-17T16:08:45",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 658,
+          "resource_id": 90,
+          "start_date": "2026-12-17",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Maurice Staub",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 659,
+          "resource_id": 90,
+          "start_date": "2026-12-19",
+          "end_date": "2026-12-19",
+          "slot": "TAG",
+          "booked_by": "Thomas Weber",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -9901,9 +9931,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Jörg Schneider"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2026-12-18 · bei Maurice Staub"
       }
     },
     {
