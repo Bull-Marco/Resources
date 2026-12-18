@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-18T15:55:12+01:00",
-  "today": "2026-12-18",
+  "exported_at": "2026-12-19T00:25:12+01:00",
+  "today": "2026-12-19",
   "resources": [
     {
       "id": 91,
@@ -3765,9 +3765,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Maurice Staub"
       }
     },
     {
@@ -3800,9 +3800,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Maurice Staub"
       }
     },
     {
@@ -5598,9 +5598,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Emanuel Klotz"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Emanuel Klotz"
       }
     },
     {
@@ -5863,9 +5863,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Mirko Nikolaus"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Mirko Nikolaus"
       }
     },
     {
@@ -9423,9 +9423,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Mirko Nikolaus"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Mirko Nikolaus"
       }
     },
     {
@@ -10022,9 +10022,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-11-30 · bei Silvia Braun"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Thomas Weber"
       }
     },
     {
@@ -11111,9 +11111,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Sebastian Brede"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Sebastian Brede"
       }
     },
     {
@@ -11306,9 +11306,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Danny Spang"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Danny Spang"
       }
     },
     {
@@ -11371,9 +11371,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Sebastian Brede"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-18 · bei Sebastian Brede"
       }
     },
     {
