@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-18T00:25:12+01:00",
+  "exported_at": "2026-12-18T08:55:11+01:00",
   "today": "2026-12-18",
   "resources": [
     {
@@ -1493,6 +1493,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-18T08:26:03",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 660,
+          "resource_id": 58,
+          "start_date": "2026-12-18",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Danny Spang",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -1500,9 +1515,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-17 · bei Gero Lind"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Danny Spang"
       }
     },
     {
@@ -6954,6 +6969,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-18T08:27:17",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 661,
+          "resource_id": 36,
+          "start_date": "2026-12-18",
+          "end_date": "2026-12-18",
+          "slot": "TAG",
+          "booked_by": "Maurice Staub",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -6961,9 +6991,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-16 · bei Gero Lind"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
