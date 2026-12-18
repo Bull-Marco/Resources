@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-18T08:55:11+01:00",
+  "exported_at": "2026-12-18T09:55:11+01:00",
   "today": "2026-12-18",
   "resources": [
     {
@@ -4076,11 +4076,27 @@
       "deleted": 0,
       "group_name": "Pool-Werkzeug",
       "group_type": "Werkzeuggruppe",
-      "bookings": [],
+      "bookings": [
+        {
+          "id": 662,
+          "resource_id": 43,
+          "start_date": "2026-12-18",
+          "end_date": "2027-12-31",
+          "slot": "TAG",
+          "booked_by": "Weber Thomas",
+          "user_id": null,
+          "project": "Wipotec Kaiserslautern",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
+        }
+      ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-12-31 · bei Weber Thomas"
       }
     },
     {
