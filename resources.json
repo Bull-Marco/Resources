@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-18T15:25:11+01:00",
+  "exported_at": "2026-12-18T15:55:12+01:00",
   "today": "2026-12-18",
   "resources": [
     {
@@ -3005,7 +3005,7 @@
           "id": 653,
           "resource_id": 106,
           "start_date": "2026-12-18",
-          "end_date": "2026-12-18",
+          "end_date": "2027-01-04",
           "slot": "TAG",
           "booked_by": "Thomas Lauerer",
           "user_id": null,
@@ -3018,9 +3018,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Thomas Lauerer"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-04 · bei Thomas Lauerer"
       }
     },
     {
@@ -4607,6 +4607,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-18T15:27:33",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 665,
+          "resource_id": 65,
+          "start_date": "2026-12-18",
+          "end_date": "2027-01-04",
+          "slot": "TAG",
+          "booked_by": "Quentin Richert",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -4614,9 +4629,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-17 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-04 · bei Quentin Richert"
       }
     },
     {
@@ -7371,6 +7386,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-18T15:27:51",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 666,
+          "resource_id": 155,
+          "start_date": "2026-12-18",
+          "end_date": "2027-01-04",
+          "slot": "TAG",
+          "booked_by": "Quentin Richert",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -7378,9 +7408,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-17 · bei Jonathan Zöllner"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-04 · bei Quentin Richert"
       }
     },
     {
@@ -9117,12 +9147,27 @@
           "returned_at": "2026-12-10T10:29:42",
           "deleted": 0,
           "deleted_at": null
+        },
+        {
+          "id": 667,
+          "resource_id": 19,
+          "start_date": "2026-12-18",
+          "end_date": "2027-01-04",
+          "slot": "TAG",
+          "booked_by": "Thomas Weber",
+          "user_id": null,
+          "project": "",
+          "notes": "",
+          "returned": 0,
+          "returned_at": null,
+          "deleted": 0,
+          "deleted_at": null
         }
       ],
       "status": {
-        "code": "available",
-        "label": "Verfügbar",
-        "detail": "Verfügbar"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-04 · bei Thomas Weber"
       }
     },
     {
@@ -10323,7 +10368,7 @@
           "id": 619,
           "resource_id": 18,
           "start_date": "2026-12-09",
-          "end_date": "2026-12-16",
+          "end_date": "2027-01-04",
           "slot": "TAG",
           "booked_by": "Quentin Richert",
           "user_id": null,
@@ -10336,9 +10381,9 @@
         }
       ],
       "status": {
-        "code": "overdue",
-        "label": "Überfällig",
-        "detail": "Überfällig seit 2026-12-16 · bei Quentin Richert"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-04 · bei Quentin Richert"
       }
     },
     {
@@ -10513,7 +10558,7 @@
           "id": 652,
           "resource_id": 55,
           "start_date": "2026-12-15",
-          "end_date": "2026-12-18",
+          "end_date": "2027-01-04",
           "slot": "TAG",
           "booked_by": "Thomas Lauerer",
           "user_id": null,
@@ -10526,9 +10571,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Thomas Lauerer"
+        "code": "out",
+        "label": "Unterwegs",
+        "detail": "Unterwegs bis 2027-01-04 · bei Thomas Lauerer"
       }
     },
     {
@@ -10733,6 +10778,21 @@
           "user_id": null,
           "project": "Rhenus",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-18T15:26:21",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 663,
+          "resource_id": 32,
+          "start_date": "2026-12-18",
+          "end_date": "2027-01-04",
+          "slot": "TAG",
+          "booked_by": "Thomas Weber",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -10742,7 +10802,7 @@
       "status": {
         "code": "out",
         "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Staub Maurice"
+        "detail": "Unterwegs bis 2027-01-04 · bei Thomas Weber"
       }
     },
     {
@@ -11124,6 +11184,21 @@
           "user_id": null,
           "project": "",
           "notes": "",
+          "returned": 1,
+          "returned_at": "2026-12-18T15:26:24",
+          "deleted": 0,
+          "deleted_at": null
+        },
+        {
+          "id": 664,
+          "resource_id": 72,
+          "start_date": "2026-12-18",
+          "end_date": "2027-01-04",
+          "slot": "TAG",
+          "booked_by": "Thomas Weber",
+          "user_id": null,
+          "project": "",
+          "notes": "",
           "returned": 0,
           "returned_at": null,
           "deleted": 0,
@@ -11133,7 +11208,7 @@
       "status": {
         "code": "out",
         "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-25 · bei Maurice Staub"
+        "detail": "Unterwegs bis 2027-01-04 · bei Thomas Weber"
       }
     },
     {
