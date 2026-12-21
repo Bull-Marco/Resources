@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-21T00:25:12+01:00",
-  "today": "2026-12-21",
+  "exported_at": "2026-12-22T00:25:12+01:00",
+  "today": "2026-12-22",
   "resources": [
     {
       "id": 91,
@@ -6467,9 +6467,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Weber Thomas"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-21 · bei Weber Thomas"
       }
     },
     {
