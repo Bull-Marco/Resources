@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-30T00:25:11+01:00",
-  "today": "2026-12-30",
+  "exported_at": "2026-12-31T00:25:12+01:00",
+  "today": "2026-12-31",
   "resources": [
     {
       "id": 91,
@@ -203,9 +203,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Dieter Wolf"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Dieter Wolf"
       }
     },
     {
@@ -1810,9 +1810,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Staub Maurice"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Staub Maurice"
       }
     },
     {
@@ -3870,9 +3870,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Maurice Staub"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Maurice Staub"
       }
     },
     {
@@ -4179,9 +4179,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Andreas Schneiders"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Andreas Schneiders"
       }
     },
     {
@@ -4664,9 +4664,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Dat Nguyen"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Dat Nguyen"
       }
     },
     {
@@ -5633,9 +5633,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Gero Lind"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Gero Lind"
       }
     },
     {
@@ -7255,9 +7255,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Fabian Ziegler-Kiefer"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Fabian Ziegler-Kiefer"
       }
     },
     {
@@ -8815,9 +8815,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Gero Lind"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Gero Lind"
       }
     },
     {
@@ -10461,9 +10461,9 @@
         }
       ],
       "status": {
-        "code": "out",
-        "label": "Unterwegs",
-        "detail": "Unterwegs bis 2026-12-31 · bei Mirko Nikolaus"
+        "code": "due",
+        "label": "Heute",
+        "detail": "Heute zurück · bei Mirko Nikolaus"
       }
     },
     {
