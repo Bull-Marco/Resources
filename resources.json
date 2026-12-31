@@ -1,6 +1,6 @@
 {
-  "exported_at": "2026-12-31T00:25:12+01:00",
-  "today": "2026-12-31",
+  "exported_at": "2027-01-01T00:25:12+01:00",
+  "today": "2027-01-01",
   "resources": [
     {
       "id": 91,
@@ -203,9 +203,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Dieter Wolf"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Dieter Wolf"
       }
     },
     {
@@ -1810,9 +1810,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Staub Maurice"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Staub Maurice"
       }
     },
     {
@@ -3870,9 +3870,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Maurice Staub"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Maurice Staub"
       }
     },
     {
@@ -4179,9 +4179,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Andreas Schneiders"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Andreas Schneiders"
       }
     },
     {
@@ -4664,9 +4664,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Dat Nguyen"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Dat Nguyen"
       }
     },
     {
@@ -5633,9 +5633,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Gero Lind"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Gero Lind"
       }
     },
     {
@@ -7255,9 +7255,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Fabian Ziegler-Kiefer"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Fabian Ziegler-Kiefer"
       }
     },
     {
@@ -8815,9 +8815,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Gero Lind"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Gero Lind"
       }
     },
     {
@@ -10461,9 +10461,9 @@
         }
       ],
       "status": {
-        "code": "due",
-        "label": "Heute",
-        "detail": "Heute zurück · bei Mirko Nikolaus"
+        "code": "overdue",
+        "label": "Überfällig",
+        "detail": "Überfällig seit 2026-12-31 · bei Mirko Nikolaus"
       }
     },
     {
